@@ -1,0 +1,6 @@
+{
+  "name": "Noor Lights and Decorating",
+  "description": "Quick four-question event inquiry page connecting customers directly to Noor Lights and Decorating on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
