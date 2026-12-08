@@ -2,6 +2,7 @@ import React, { useMemo, useRef, useState } from 'react';
 import { LeadFilterForm } from './components/LeadFilterForm';
 import { ShowcaseSlider, SlideItem } from './components/ShowcaseSlider';
 import { WhatsAppReadyCard } from './components/WhatsAppReadyCard';
+import { trackMetaLead } from './utils/pixel';
 import {
   LeadField,
   LeadFormData,
@@ -71,6 +72,7 @@ export default function App() {
     }
 
     const url = buildWhatsAppUrl(formData, whatsappNumber);
+    trackMetaLead();
     setErrors({});
     setSubmittedUrl(url);
 
